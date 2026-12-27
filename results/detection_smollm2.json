@@ -1,0 +1,13 @@
+{
+  "test_cases": 180,
+  "threshold_from_dev": -9.75,
+  "planted_errors_flagged": 0.8444444444444444,
+  "original_facts_flagged": 0.04491017964071856,
+  "auc_cond": 0.9669161676646707,
+  "auc_cond_minus_prior": 0.8117556553559548,
+  "corrupted_scored_worse_than_original": {
+    "perplexity": 0.9611111111111111,
+    "weighted_perplexity": 0.9611111111111111,
+    "grounding": 0.7944444444444444
+  }
+}

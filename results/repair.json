@@ -1,0 +1,62 @@
+{
+  "cases": 79,
+  "threshold": -9.75,
+  "methods": {
+    "refinement loop": {
+      "fixed": 0.6582278481012658,
+      "error_removed": 0.8227848101265823,
+      "original_words_kept": 0.9609453424741417,
+      "grew_over_50_percent": 0.0
+    },
+    "loop without swaps": {
+      "fixed": 0.4050632911392405,
+      "error_removed": 0.5189873417721519,
+      "original_words_kept": 0.9622966797881836,
+      "grew_over_50_percent": 0.0
+    },
+    "unguided prompt": {
+      "fixed": 0.5189873417721519,
+      "error_removed": 0.6962025316455697,
+      "original_words_kept": 0.7688427615648545,
+      "grew_over_50_percent": 0.34177215189873417
+    }
+  },
+  "first_examples": [
+    {
+      "right": "Germany",
+      "planted": "Gunners",
+      "before": "Serge Gnabry impressed for Arsenal last season before suffering injury. Midfielder has been out for more than a year after with serious knee injury. Gnabry played 90 minutes for Arsenal development squad on Monday. Gunners\u00a0Under 21 international says he is feeling 'better and better.'",
+      "after": "Serge Gnabry impressed for Arsenal last season before suffering injury. Midfielder has been out for more than a year after with serious knee injury. Gnabry played 90 minutes for Arsenal development squad on Monday. Gunners\u00a0Under 21 international says he is feeling 'better and better.'"
+    },
+    {
+      "right": "Gnabry",
+      "planted": "League",
+      "before": "League believes he is feeling better all the time. He has been recovering from serious knee injury. The player has stated that he is now very much looking forward to the future matchups.",
+      "after": "Gnabry believes he is feeling better all the time. He has been recovering from serious knee injury. The player has stated that he is now very much looking forward to the future matchups."
+    },
+    {
+      "right": "Scotland",
+      "planted": "Times",
+      "before": "Dr Adrian Quarterman has suggested mirrored\u00a0satellites\u00a0to collect sunlight. The beams can then be converted into laser light and sent down to earth. The\u00a0physicist\u00a0 believes it could even make solar power feasible in Times. But he admits you might need to worry about who is in control of them.",
+      "after": "Dr Adrian Quarterman has suggested mirrored satellites to collect sunlight. The beams can then be converted into laser light and sent down to Earth. The physicist believes it could even make solar power feasible in Scotland. However, he admits you might need to worry about who is in control of them."
+    },
+    {
+      "right": "2",
+      "planted": "28",
+      "before": "One teacher got banned for letting his classroom children cheat on an exam, this caused a huge ordeal at the school. The teacher was banned from the school for 28 years and can't come back. The teachers actions impacted the school on a multitude of ways.",
+      "after": "One teacher got banned for letting his classroom children cheat on an exam, this caused a huge ordeal at the school. The teacher was banned from the school for 28 years and can't come back. The teachers actions impacted the school on a multitude of ways."
+    },
+    {
+      "right": "21-year-old",
+      "planted": "20th",
+      "before": "Harry Kane has been in superb form for Tottenham this season. The 20th has scored 30 goals in all competitions for Spurs. Kane also made his England debut, and scored within two minutes.",
+      "after": "Harry Kane has been in superb form for Tottenham this season. The 20-year-old striker has scored 30 goals in all competitions for Spurs. Kane also made his England debut, and scored within two minutes."
+    },
+    {
+      "right": "Kane",
+      "planted": "Newcastle",
+      "before": "Harry Newcastle, who is known as an amazing baseball player, has been nominated for the pfa player award. He is also nominated for the young player award.",
+      "after": "Harry Kane, who is known as an amazing football player, has been nominated for the PFA Player award. He is also nominated for the Young Player award."
+    }
+  ]
+}

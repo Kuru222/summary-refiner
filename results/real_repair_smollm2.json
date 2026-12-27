@@ -1,0 +1,17 @@
+{
+  "cases": 100,
+  "loop": {
+    "changed": 0.19,
+    "marked_text_gone": 0.03,
+    "original_words_kept": 0.988,
+    "length_ratio": 0.988,
+    "bartscore_change": 0.054
+  },
+  "unguided": {
+    "changed": 0.43,
+    "marked_text_gone": 0.07,
+    "original_words_kept": 0.934,
+    "length_ratio": 0.995,
+    "bartscore_change": 0.197
+  }
+}

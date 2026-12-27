@@ -1,0 +1,117 @@
+{
+  "articles": 149,
+  "summaries": 894,
+  "with_hallucination": 203,
+  "summary_auc": {
+    "perplexity": {
+      "value": 0.648,
+      "ci95": [
+        0.612,
+        0.689
+      ]
+    },
+    "weighted_perplexity": {
+      "value": 0.637,
+      "ci95": [
+        0.598,
+        0.679
+      ]
+    },
+    "grounding": {
+      "value": 0.579,
+      "ci95": [
+        0.533,
+        0.623
+      ]
+    },
+    "least_likely_fact": {
+      "value": 0.534,
+      "ci95": [
+        0.491,
+        0.571
+      ]
+    },
+    "least_likely_word": {
+      "value": 0.535,
+      "ci95": [
+        0.487,
+        0.576
+      ]
+    },
+    "BARTScore": {
+      "value": 0.623,
+      "ci95": [
+        0.587,
+        0.657
+      ]
+    },
+    "facts_missing_from_article": {
+      "value": 0.593,
+      "ci95": [
+        0.551,
+        0.637
+      ]
+    },
+    "length (control)": {
+      "value": 0.508,
+      "ci95": [
+        0.461,
+        0.56
+      ]
+    }
+  },
+  "word_level": {
+    "auc_all_words": {
+      "value": 0.6,
+      "ci95": [
+        0.577,
+        0.627
+      ]
+    },
+    "auc_all_words_minus_prior": {
+      "value": 0.631,
+      "ci95": [
+        0.612,
+        0.649
+      ]
+    },
+    "auc_facts": {
+      "value": 0.646,
+      "ci95": [
+        0.609,
+        0.69
+      ]
+    },
+    "auc_facts_missing_from_article": {
+      "value": 0.591,
+      "ci95": [
+        0.565,
+        0.623
+      ]
+    },
+    "facts_at_loop_threshold": {
+      "threshold": -9.75,
+      "hallucinated_flagged": 0.02,
+      "supported_flagged": 0.007,
+      "precision": 0.075
+    },
+    "facts_at_dev_threshold": {
+      "threshold": -0.75,
+      "hallucinated_flagged": 0.431,
+      "supported_flagged": 0.227,
+      "precision": 0.048
+    },
+    "facts_missing_from_article": {
+      "hallucinated_flagged": 0.22,
+      "supported_flagged": 0.038,
+      "precision": 0.133
+    }
+  },
+  "span_level": {
+    "spans": 243,
+    "contain_a_fact": 171,
+    "caught_at_loop_threshold": 7,
+    "caught_at_dev_threshold": 120,
+    "caught_by_missing_from_article": 67
+  }
+}

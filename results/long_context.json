@@ -1,0 +1,48 @@
+{
+  "cases": 20,
+  "article_alone": {
+    "true_summary_preferred": 1.0,
+    "grounding": 2.3279644716675745
+  },
+  "whole_4000": {
+    "0.0": {
+      "true_summary_preferred": 1.0,
+      "grounding": 2.195803591275671
+    },
+    "0.5": {
+      "true_summary_preferred": 1.0,
+      "grounding": 1.8231448654925562
+    },
+    "1.0": {
+      "true_summary_preferred": 1.0,
+      "grounding": 1.9585248631796361
+    }
+  },
+  "whole_30000": {
+    "0.0": {
+      "true_summary_preferred": 1.0,
+      "grounding": 2.0217284771993653
+    },
+    "0.5": {
+      "true_summary_preferred": 1.0,
+      "grounding": 1.6480681878270336
+    },
+    "1.0": {
+      "true_summary_preferred": 1.0,
+      "grounding": 2.0841388148073285
+    }
+  },
+  "chunked_30000": {
+    "0.5": {
+      "true_summary_preferred": 1.0,
+      "grounding": 2.3815252509885436
+    }
+  },
+  "chunked_100000": {
+    "0.5": {
+      "true_summary_preferred": 1.0,
+      "grounding": 2.2728364056934494
+    },
+    "cases": 10
+  }
+}

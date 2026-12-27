@@ -1,0 +1,308 @@
+{
+  "perplexity": {
+    "consistency": {
+      "summary_spearman": 0.458,
+      "ci95": [
+        0.417,
+        0.499
+      ],
+      "system_kendall": 0.667
+    },
+    "relevance": {
+      "summary_spearman": 0.314,
+      "ci95": [
+        0.262,
+        0.365
+      ],
+      "system_kendall": 0.4
+    },
+    "coherence": {
+      "summary_spearman": 0.342,
+      "ci95": [
+        0.29,
+        0.392
+      ],
+      "system_kendall": 0.2
+    },
+    "fluency": {
+      "summary_spearman": 0.37,
+      "ci95": [
+        0.327,
+        0.411
+      ],
+      "system_kendall": 0.46
+    }
+  },
+  "weighted_perplexity": {
+    "consistency": {
+      "summary_spearman": 0.434,
+      "ci95": [
+        0.39,
+        0.479
+      ],
+      "system_kendall": 0.733
+    },
+    "relevance": {
+      "summary_spearman": 0.342,
+      "ci95": [
+        0.292,
+        0.39
+      ],
+      "system_kendall": 0.5
+    },
+    "coherence": {
+      "summary_spearman": 0.351,
+      "ci95": [
+        0.3,
+        0.402
+      ],
+      "system_kendall": 0.333
+    },
+    "fluency": {
+      "summary_spearman": 0.34,
+      "ci95": [
+        0.291,
+        0.387
+      ],
+      "system_kendall": 0.544
+    }
+  },
+  "grounding": {
+    "consistency": {
+      "summary_spearman": 0.261,
+      "ci95": [
+        0.208,
+        0.314
+      ],
+      "system_kendall": 0.35
+    },
+    "relevance": {
+      "summary_spearman": 0.098,
+      "ci95": [
+        0.039,
+        0.154
+      ],
+      "system_kendall": 0.317
+    },
+    "coherence": {
+      "summary_spearman": 0.194,
+      "ci95": [
+        0.132,
+        0.254
+      ],
+      "system_kendall": 0.283
+    },
+    "fluency": {
+      "summary_spearman": 0.213,
+      "ci95": [
+        0.159,
+        0.268
+      ],
+      "system_kendall": 0.226
+    }
+  },
+  "BARTScore": {
+    "consistency": {
+      "summary_spearman": 0.25,
+      "ci95": [
+        0.195,
+        0.303
+      ],
+      "system_kendall": 0.167
+    },
+    "relevance": {
+      "summary_spearman": 0.324,
+      "ci95": [
+        0.273,
+        0.375
+      ],
+      "system_kendall": 0.633
+    },
+    "coherence": {
+      "summary_spearman": 0.492,
+      "ci95": [
+        0.456,
+        0.529
+      ],
+      "system_kendall": 0.767
+    },
+    "fluency": {
+      "summary_spearman": 0.248,
+      "ci95": [
+        0.194,
+        0.296
+      ],
+      "system_kendall": 0.477
+    }
+  },
+  "ROUGE-1": {
+    "consistency": {
+      "summary_spearman": 0.175,
+      "ci95": [
+        0.133,
+        0.215
+      ],
+      "system_kendall": 0.3
+    },
+    "relevance": {
+      "summary_spearman": 0.29,
+      "ci95": [
+        0.227,
+        0.348
+      ],
+      "system_kendall": 0.567
+    },
+    "coherence": {
+      "summary_spearman": 0.191,
+      "ci95": [
+        0.133,
+        0.248
+      ],
+      "system_kendall": 0.367
+    },
+    "fluency": {
+      "summary_spearman": 0.146,
+      "ci95": [
+        0.099,
+        0.194
+      ],
+      "system_kendall": 0.477
+    }
+  },
+  "ROUGE-2": {
+    "consistency": {
+      "summary_spearman": 0.172,
+      "ci95": [
+        0.121,
+        0.219
+      ],
+      "system_kendall": 0.183
+    },
+    "relevance": {
+      "summary_spearman": 0.214,
+      "ci95": [
+        0.153,
+        0.271
+      ],
+      "system_kendall": 0.483
+    },
+    "coherence": {
+      "summary_spearman": 0.158,
+      "ci95": [
+        0.097,
+        0.215
+      ],
+      "system_kendall": 0.25
+    },
+    "fluency": {
+      "summary_spearman": 0.149,
+      "ci95": [
+        0.102,
+        0.197
+      ],
+      "system_kendall": 0.46
+    }
+  },
+  "ROUGE-L": {
+    "consistency": {
+      "summary_spearman": 0.177,
+      "ci95": [
+        0.123,
+        0.226
+      ],
+      "system_kendall": 0.083
+    },
+    "relevance": {
+      "summary_spearman": 0.246,
+      "ci95": [
+        0.185,
+        0.306
+      ],
+      "system_kendall": 0.483
+    },
+    "coherence": {
+      "summary_spearman": 0.214,
+      "ci95": [
+        0.148,
+        0.271
+      ],
+      "system_kendall": 0.383
+    },
+    "fluency": {
+      "summary_spearman": 0.154,
+      "ci95": [
+        0.103,
+        0.209
+      ],
+      "system_kendall": 0.36
+    }
+  },
+  "BLEU": {
+    "consistency": {
+      "summary_spearman": 0.109,
+      "ci95": [
+        0.052,
+        0.161
+      ],
+      "system_kendall": -0.05
+    },
+    "relevance": {
+      "summary_spearman": 0.207,
+      "ci95": [
+        0.153,
+        0.265
+      ],
+      "system_kendall": 0.283
+    },
+    "coherence": {
+      "summary_spearman": 0.241,
+      "ci95": [
+        0.184,
+        0.294
+      ],
+      "system_kendall": 0.383
+    },
+    "fluency": {
+      "summary_spearman": 0.125,
+      "ci95": [
+        0.068,
+        0.181
+      ],
+      "system_kendall": 0.226
+    }
+  },
+  "length (control)": {
+    "consistency": {
+      "summary_spearman": 0.089,
+      "ci95": [
+        0.034,
+        0.147
+      ],
+      "system_kendall": 0.433
+    },
+    "relevance": {
+      "summary_spearman": 0.124,
+      "ci95": [
+        0.061,
+        0.192
+      ],
+      "system_kendall": 0.167
+    },
+    "coherence": {
+      "summary_spearman": -0.02,
+      "ci95": [
+        -0.083,
+        0.041
+      ],
+      "system_kendall": -0.033
+    },
+    "fluency": {
+      "summary_spearman": 0.001,
+      "ci95": [
+        -0.053,
+        0.053
+      ],
+      "system_kendall": 0.192
+    }
+  }
+}

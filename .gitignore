@@ -1,0 +1,7 @@
+.venv/
+venv/
+.pip-cache/
+.env
+models/
+data/
+__pycache__/

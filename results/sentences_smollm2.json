@@ -1,0 +1,120 @@
+{
+  "dev_sentences": 3318,
+  "test_sentences": 4944,
+  "test_hallucinated": 262,
+  "rules": {
+    "judge": {
+      "cut": 1.125,
+      "auc": {
+        "value": 0.642,
+        "ci95": [
+          0.577,
+          0.698
+        ]
+      },
+      "hallucinated_flagged": 0.202,
+      "supported_flagged": 0.084,
+      "precision": 0.118
+    },
+    "perplexity": {
+      "cut": 1.944,
+      "auc": {
+        "value": 0.685,
+        "ci95": [
+          0.644,
+          0.729
+        ]
+      },
+      "hallucinated_flagged": 0.202,
+      "supported_flagged": 0.086,
+      "precision": 0.116
+    },
+    "least_likely_fact": {
+      "cut": 5.789,
+      "auc": {
+        "value": 0.59,
+        "ci95": [
+          0.538,
+          0.649
+        ]
+      },
+      "hallucinated_flagged": 0.164,
+      "supported_flagged": 0.094,
+      "precision": 0.089
+    },
+    "facts_missing": {
+      "cut": 1.0,
+      "auc": {
+        "value": 0.593,
+        "ci95": [
+          0.562,
+          0.637
+        ]
+      },
+      "hallucinated_flagged": 0.103,
+      "supported_flagged": 0.011,
+      "precision": 0.351
+    },
+    "words_missing": {
+      "cut": 0.571,
+      "auc": {
+        "value": 0.677,
+        "ci95": [
+          0.644,
+          0.717
+        ]
+      },
+      "hallucinated_flagged": 0.195,
+      "supported_flagged": 0.087,
+      "precision": 0.111
+    },
+    "combined": {
+      "cut": -1.857,
+      "auc": {
+        "value": 0.715,
+        "ci95": [
+          0.654,
+          0.771
+        ]
+      },
+      "hallucinated_flagged": 0.359,
+      "supported_flagged": 0.097,
+      "precision": 0.171
+    },
+    "refinement loop's flag": {
+      "hallucinated_flagged": 0.038,
+      "supported_flagged": 0.042,
+      "precision": 0.048
+    }
+  },
+  "combined_minus": {
+    "perplexity": {
+      "value": 0.031,
+      "ci95": [
+        -0.005,
+        0.066
+      ]
+    },
+    "words_missing": {
+      "value": 0.038,
+      "ci95": [
+        -0.02,
+        0.089
+      ]
+    },
+    "judge": {
+      "value": 0.073,
+      "ci95": [
+        0.05,
+        0.102
+      ]
+    }
+  },
+  "combined_weights": {
+    "judge": 0.575,
+    "perplexity": 0.266,
+    "least_likely_fact": -0.258,
+    "facts_missing": 0.467,
+    "words_missing": 0.199
+  }
+}

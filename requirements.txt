@@ -1,0 +1,7 @@
+torch>=2.4
+transformers>=5.27
+accelerate
+rouge-score
+sacrebleu
+pyarrow
+scipy
